@@ -1,0 +1,9 @@
+[wifi_station]
+ssid=YOUR_WIFI_SSID
+passphrase=YOUR_WIFI_PASSWORD
+ip=192.168.1.240
+netmask=255.255.255.0
+gateway=192.168.1.1
+
+[aging_test]
+aging_value=0

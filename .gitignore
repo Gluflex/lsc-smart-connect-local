@@ -1,0 +1,15 @@
+# Never commit flash dumps, built images, or vendor binaries
+*.bin
+*.sqsh
+anyka_ipc
+anyka_ipc.*
+mtd*.bin
+# Never commit real secrets
+_ak39_factory.ini
+*secret*
+*.pem
+*.key
+# Noise
+*.log
+__pycache__/
+*.pyc

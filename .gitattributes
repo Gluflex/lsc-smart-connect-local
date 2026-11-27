@@ -1,0 +1,8 @@
+* text=auto
+sd-hijack/hack.sh text eol=lf
+sd-hijack/hostapd text eol=lf
+sd-hijack/shadow text eol=lf
+sd-hijack/_ht_ap_mode.conf text eol=lf
+sd-hijack/_ak39_factory.ini.example text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
